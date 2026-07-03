@@ -1,0 +1,107 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", serif;
+  --font-sans: "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  --color-gold-50: #fbf8f1;
+  --color-gold-100: #f6efe0;
+  --color-gold-200: #ecdcbe;
+  --color-gold-300: #debf91;
+  --color-gold-400: #cd9f63;
+  --color-gold-500: #be8243;
+  --color-gold-600: #a96733;
+  --color-gold-700: #8d4f29;
+  --color-gold-800: #723e23;
+  --color-gold-900: #5d341f;
+  --color-gold-950: #351b0f;
+  
+  --color-purple-luxury: #0b0514;
+  --color-purple-deep: #06020c;
+  --color-purple-glow: #1f0d3d;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-12px) rotate(1deg); }
+}
+
+@keyframes float-slow {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-8px); }
+}
+
+@keyframes pulse-slow {
+  0%, 100% { opacity: 0.35; filter: blur(40px); }
+  50% { opacity: 0.65; filter: blur(60px); }
+}
+
+@keyframes draw-line {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.animate-float {
+  animation: float 8s ease-in-out infinite;
+}
+
+.animate-float-slow {
+  animation: float-slow 10s ease-in-out infinite;
+}
+
+.animate-pulse-slow {
+  animation: pulse-slow 8s ease-in-out infinite;
+}
+
+@keyframes pulse-btn {
+  0%, 100% { transform: scale(1); box-shadow: 0 10px 30px rgba(190, 130, 67, 0.35); }
+  50% { transform: scale(1.025); box-shadow: 0 10px 45px rgba(222, 191, 145, 0.65); }
+}
+
+.animate-pulse-btn {
+  animation: pulse-btn 2.2s ease-in-out infinite;
+}
+
+.glass-premium {
+  background: rgba(11, 5, 20, 0.6);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(222, 191, 145, 0.12);
+}
+
+.glass-premium-accent {
+  background: rgba(22, 11, 38, 0.7);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(222, 191, 145, 0.22);
+}
+
+.glow-purple {
+  box-shadow: 0 0 60px rgba(139, 92, 246, 0.08);
+}
+
+.glow-gold {
+  box-shadow: 0 0 50px rgba(222, 191, 145, 0.07);
+}
+
+.text-glow-gold {
+  text-shadow: 0 0 20px rgba(222, 191, 145, 0.35);
+}
+
+/* Custom scrollbar for luxurious feel */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #06020c;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(222, 191, 145, 0.2);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(222, 191, 145, 0.4);
+}

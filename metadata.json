@@ -1,0 +1,6 @@
+{
+  "name": "Leitura de Mãos Premium",
+  "description": "Uma experiência cinematográfica e luxuosa para descobrir os mistérios e propósitos gravados nas linhas da sua mão.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
